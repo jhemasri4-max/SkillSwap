@@ -131,6 +131,19 @@ uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 
 Edit `.env` before starting the backend.
 
+## Automated Session Reminder Emails
+
+Automated reminder emails use the GitHub Actions workflow in `.github/workflows/session-reminders.yml`. It checks for sessions every 30 minutes, so reminders are sent within roughly the hour before a session; scheduled runs can be delayed by GitHub.
+
+To enable delivery:
+
+1. Configure an SMTP email provider and verify the sender address.
+2. In the GitHub repository, open **Settings → Secrets and variables → Actions**.
+3. Add repository secrets named `DATABASE_URL`, `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, and `SMTP_FROM_EMAIL`.
+4. Open **Actions → Send session reminder emails** and run the workflow manually once to test it.
+
+The database URL and SMTP credentials are stored as GitHub Actions secrets, not in the repository. Registration does not send welcome or verification emails.
+
 ## Frontend Setup
 
 Open a second terminal:
