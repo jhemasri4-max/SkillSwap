@@ -1,0 +1,38 @@
+@media (max-height: 720px) {
+  .sidebar {
+    overflow-y: auto;
+    padding-top: 14px;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+  }
+
+  .brand {
+    margin-bottom: 25px;
+  }
+
+  .workspace-label {
+    margin-bottom: 8px;
+  }
+
+  .primary-nav {
+    gap: 3px;
+  }
+
+  .nav-link {
+    height: 34px;
+  }
+
+  .sidebar-bottom {
+    gap: 2px;
+  }
+
+  .sidebar-note {
+    margin-bottom: 10px;
+    padding: 9px 10px;
+  }
+
+  .sidebar-note p {
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+}
